@@ -1163,13 +1163,13 @@
       "paired_record_sha256": "2a2c4ac9935a6c55dcb60e4dafff10e076482cf45c84063970caa835e8a4f012",
       "target_record_sha256": "e5ed9e0bb35f4a76659f10be39800bf7c71bbd85af3d45b0da489ecd117f988f",
       "target_statement_sha256": {
-        "Qatlib.Papers.CoherentReset26.MainResults.balanced_is_unitary": "10c58051310a8edcd411f8ff6273fe8113574c48c0a651a59a9481231ff2b5dd",
+        "Qatlib.Papers.CoherentReset26.MainResults.balanced_is_unitary": "a52edb6376edf346b3062e0b9f3c4676d86d3260ef4aa8420d4822a6ab6abc28",
         "Qatlib.Papers.CoherentReset26.MainResults.before_reset_entries": "105cf0e288d393c5363583c2043e042eb8b1420d7b80be30eb47baa5b4ac3e31",
         "Qatlib.Papers.CoherentReset26.MainResults.before_reset_fermion_bound": "c138eb7d28b1c470a3d6397d4ecadb8a8cd23c22a1733ff598a03569c2e4ab1a",
         "Qatlib.Papers.CoherentReset26.MainResults.before_reset_matches_both": "32243908c081fd317397d79f483b886c82ae01015c11dc0697561fa674909458",
         "Qatlib.Papers.CoherentReset26.MainResults.before_reset_physical": "3b4a8a5c9384911c4e2ac45e35f0c831a23793b981b22531474a870a2fe133f7",
         "Qatlib.Papers.CoherentReset26.MainResults.rotation_formulas_disagree": "f1338779b22e54e09cf4a9c4d6b85bc039f73a503a6f461300d9491f308a6a27",
-        "Qatlib.Papers.CoherentReset26.MainResults.rotation_is_unitary": "89ad9ab07aa4c800e1f67e14dbb49d1d77c0134343b0f3002ef7ca8495d0105a",
+        "Qatlib.Papers.CoherentReset26.MainResults.rotation_is_unitary": "55926c01c0446d4af2e20ac70f469a66ebc2267dcd135f8e626145d257396f0c",
         "Qatlib.Papers.CoherentReset26.MainResults.vacuum_ec_negative_form": "3183cf83a16048d5f0a1a3191a8813607ddfdc7e8a8026af04ee203c27a3069f",
         "Qatlib.Papers.CoherentReset26.MainResults.vacuum_ec_not_posSemidef": "612895781163ea3aed79bfc945dbc7dd5b1d609014f33a1a3dcc2fd128f09459",
         "Qatlib.Papers.CoherentReset26.MainResults.vacuum_ri_entries": "b3920c21bd68e198ad856e6e397516b5951ea9b8cfce18580427ddc310394bc7"
@@ -1329,17 +1329,17 @@
       "target_record_sha256": "29259e89db5339b6b24ec22e6f684d577d8e89fee03dd8734ffa2d6607505798",
       "target_statement_sha256": {
         "Qatlib.Papers.ErgotropicGap16.MainResults.both_marginals": "984195b0f7372b1a2d4a8421881d81bed52b717d119718e263ea5e74159b70ee",
-        "Qatlib.Papers.ErgotropicGap16.MainResults.globally_passive": "d462ec76510d3e2c5912ebb3715bc6eb274444417ab1a65c2a690aae5205e6fd",
-        "Qatlib.Papers.ErgotropicGap16.MainResults.marginals_passive": "6386804ca2dd20400aeb0dc9164a681c8ee2a35c72e69be9c00afdaeb9364e65",
+        "Qatlib.Papers.ErgotropicGap16.MainResults.globally_passive": "63116d753acf454b48719ab3da795927216732c5e3e83443400db27a99831383",
+        "Qatlib.Papers.ErgotropicGap16.MainResults.marginals_passive": "869ce9be42a8fe2f460bdce31852af366acd52382617be7fed6e0ca69622a0ed",
         "Qatlib.Papers.ErgotropicGap16.MainResults.partial_transpose_form": "982d17b59cac471438e1cecd495d007a8aa3418ed5c5932d0f60d3c18ab3af89",
         "Qatlib.Papers.ErgotropicGap16.MainResults.partial_transpose_minor": "1b0d32d6f36b28ae391ce8c709be3add5a5eb3d422ace162b830faab3388dcc0",
-        "Qatlib.Papers.ErgotropicGap16.MainResults.proposition_one_counterexample": "8ad1cc1a90bc259903f00b0362848482be935f20133126c2d371cbf6f2a82595",
+        "Qatlib.Papers.ErgotropicGap16.MainResults.proposition_one_counterexample": "6f6dea870d95add955bb43fbecd8cf3a01c40cad0586ba9864d3a792fa4dbffb",
         "Qatlib.Papers.ErgotropicGap16.MainResults.state_density": "d4770592e2e7564a0783c77025e1f225ddabec98b9d2ddbbc1fdb15e2d059bf1",
         "Qatlib.Papers.ErgotropicGap16.MainResults.state_energy": "bd4018d11ac6fe02d0d89d069e4f0bcd16670e4f1e624f3bccb69597e3fe800d",
         "Qatlib.Papers.ErgotropicGap16.MainResults.state_entangled": "fbde1dfa963cf91ba328c6e5faeeacc0e10e4b364e3857eca3d18abc9c43a54d",
         "Qatlib.Papers.ErgotropicGap16.MainResults.state_half_bound": "7b8b0ed12aba62efc7079930f888d6c82d7be52a5b7293fa15779822fa26dd73",
         "Qatlib.Papers.ErgotropicGap16.MainResults.totalH_additive": "75b02e3876e6ab8a6987c14bdbc5225fb9692d959ed85df93823282f29f77d34",
-        "Qatlib.Papers.ErgotropicGap16.MainResults.zero_ergotropy": "7a813c096e484a4fffeb63ad161349eb83e431e98ec1d6aa70e03f7402e69c61"
+        "Qatlib.Papers.ErgotropicGap16.MainResults.zero_ergotropy": "1d94860cd5f69f49afb64ccf5b683c698b58bee67e8ea9d8ad92c71ab20fcd37"
       },
       "source_statement_sha256": {
         "Qatlib.Papers.ErgotropicGap16.MainResults.both_marginals": "984195b0f7372b1a2d4a8421881d81bed52b717d119718e263ea5e74159b70ee",
@@ -9716,5 +9716,6 @@
     }
   },
   "updated_modules": [],
-  "shared_index_sha256": "b19bed4dddcb6692215c3ac35a397e349b419d421c017867699f7aa4f5257327"
+  "shared_index_sha256": "b19bed4dddcb6692215c3ac35a397e349b419d421c017867699f7aa4f5257327",
+  "compiled_comparison_sha256": "97195a891c1ad5f68b16c3d89f7bc077cad49ef055ef02bc6cf2854488cf247e"
 }

@@ -1,0 +1,54 @@
+{
+  "run": 49832509136,
+  "attempt": 1,
+  "url": "https://github.com/quantum-atlas-ai/QatlibQuantumDynamics/actions/runs/49832509136",
+  "commit": "1bbca74f330784e86a7fe6bc3799859eae6df26c",
+  "artifact": 17018535011,
+  "digest": "sha256:0d7f512490d75b4ada6f233bfbf3aba8297e375544b3c9cb47bd0d0f708653e7",
+  "declarations_sha256": "b9020dd0d17dd4f5fb88df8e3836f54dec2f289e00da2c9819a5984894a44864",
+  "modules": 219,
+  "declarations": 1848,
+  "comparison": {
+    "raw_sha256": "bda75b133f2c7e128f59d77cf7528d84324eda8fee8a7808335e59870e0a66e8",
+    "tool_sha256": "99ac263dc8ed0673e98a243d16e1c4ecdd7eff7fae556b00b95b712cf90d55d3",
+    "old_declaration_sha256": "44eb7afe183674f046ba4c9c41f36cddc1fd5947e98a17cadb7215e3a7a7fc7c",
+    "modules": {
+      "QatlibQuantumDynamics.Papers.CoherentReset26.MainResults.VacuumReset": "Qatlib.Papers.CoherentReset26.MainResults.VacuumReset",
+      "QatlibQuantumDynamics.Papers.ErgotropicGap16.MainResults.DegeneratePassivity": "Qatlib.Papers.ErgotropicGap16.MainResults.DegeneratePassivity"
+    },
+    "exit_code": 0,
+    "mismatches": {}
+  },
+  "statement_renderings": {
+    "Qatlib.Papers.CoherentReset26.MainResults.balanced_is_unitary": {
+      "module": "QatlibQuantumDynamics.Papers.CoherentReset26.MainResults.VacuumReset",
+      "previous_sha256": "10c58051310a8edcd411f8ff6273fe8113574c48c0a651a59a9481231ff2b5dd",
+      "actual_sha256": "a52edb6376edf346b3062e0b9f3c4676d86d3260ef4aa8420d4822a6ab6abc28"
+    },
+    "Qatlib.Papers.CoherentReset26.MainResults.rotation_is_unitary": {
+      "module": "QatlibQuantumDynamics.Papers.CoherentReset26.MainResults.VacuumReset",
+      "previous_sha256": "89ad9ab07aa4c800e1f67e14dbb49d1d77c0134343b0f3002ef7ca8495d0105a",
+      "actual_sha256": "55926c01c0446d4af2e20ac70f469a66ebc2267dcd135f8e626145d257396f0c"
+    },
+    "Qatlib.Papers.ErgotropicGap16.MainResults.globally_passive": {
+      "module": "QatlibQuantumDynamics.Papers.ErgotropicGap16.MainResults.DegeneratePassivity",
+      "previous_sha256": "d462ec76510d3e2c5912ebb3715bc6eb274444417ab1a65c2a690aae5205e6fd",
+      "actual_sha256": "63116d753acf454b48719ab3da795927216732c5e3e83443400db27a99831383"
+    },
+    "Qatlib.Papers.ErgotropicGap16.MainResults.marginals_passive": {
+      "module": "QatlibQuantumDynamics.Papers.ErgotropicGap16.MainResults.DegeneratePassivity",
+      "previous_sha256": "6386804ca2dd20400aeb0dc9164a681c8ee2a35c72e69be9c00afdaeb9364e65",
+      "actual_sha256": "869ce9be42a8fe2f460bdce31852af366acd52382617be7fed6e0ca69622a0ed"
+    },
+    "Qatlib.Papers.ErgotropicGap16.MainResults.proposition_one_counterexample": {
+      "module": "QatlibQuantumDynamics.Papers.ErgotropicGap16.MainResults.DegeneratePassivity",
+      "previous_sha256": "8ad1cc1a90bc259903f00b0362848482be935f20133126c2d371cbf6f2a82595",
+      "actual_sha256": "6f6dea870d95add955bb43fbecd8cf3a01c40cad0586ba9864d3a792fa4dbffb"
+    },
+    "Qatlib.Papers.ErgotropicGap16.MainResults.zero_ergotropy": {
+      "module": "QatlibQuantumDynamics.Papers.ErgotropicGap16.MainResults.DegeneratePassivity",
+      "previous_sha256": "7a813c096e484a4fffeb63ad161349eb83e431e98ec1d6aa70e03f7402e69c61",
+      "actual_sha256": "1d94860cd5f69f49afb64ccf5b683c698b58bee67e8ea9d8ad92c71ab20fcd37"
+    }
+  }
+}

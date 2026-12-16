@@ -167,8 +167,8 @@
         "paper_id": "CoherentReset26"
       }
     ],
-    "statement": "theorem balanced_is_unitary : Qatlib.Papers.CoherentReset26.MainResults.balancedUnitary ∈ 𝐔[Fin 2]",
-    "statement_sha256": "10c58051310a8edcd411f8ff6273fe8113574c48c0a651a59a9481231ff2b5dd"
+    "statement": "theorem balanced_is_unitary : Qatlib.Papers.CoherentReset26.MainResults.balancedUnitary ∈ Matrix.unitaryGroup (Fin 2) ℂ",
+    "statement_sha256": "a52edb6376edf346b3062e0b9f3c4676d86d3260ef4aa8420d4822a6ab6abc28"
   },
   "Qatlib.Papers.CoherentReset26.MainResults.before_reset_entries": {
     "file": "QatlibQuantumDynamics/Papers/CoherentReset26/MainResults/VacuumReset.lean",
@@ -264,8 +264,8 @@
         "paper_id": "CoherentReset26"
       }
     ],
-    "statement": "theorem rotation_is_unitary : Qatlib.Papers.CoherentReset26.MainResults.rotationUnitary ∈ 𝐔[Fin 2]",
-    "statement_sha256": "89ad9ab07aa4c800e1f67e14dbb49d1d77c0134343b0f3002ef7ca8495d0105a"
+    "statement": "theorem rotation_is_unitary : Qatlib.Papers.CoherentReset26.MainResults.rotationUnitary ∈ Matrix.unitaryGroup (Fin 2) ℂ",
+    "statement_sha256": "55926c01c0446d4af2e20ac70f469a66ebc2267dcd135f8e626145d257396f0c"
   },
   "Qatlib.Papers.CoherentReset26.MainResults.vacuum_ec_negative_form": {
     "file": "QatlibQuantumDynamics/Papers/CoherentReset26/MainResults/VacuumReset.lean",
@@ -473,8 +473,8 @@
         "paper_id": "ErgotropicGap16"
       }
     ],
-    "statement": "theorem globally_passive : ∀ U ∈ 𝐔[Qatlib.Papers.ErgotropicGap16.MainResults.TwoQubit],\n  Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n      Qatlib.Papers.ErgotropicGap16.MainResults.state ≤\n    Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n      (Qatlib.Papers.ErgotropicGap16.MainResults.rotate U Qatlib.Papers.ErgotropicGap16.MainResults.state)",
-    "statement_sha256": "d462ec76510d3e2c5912ebb3715bc6eb274444417ab1a65c2a690aae5205e6fd"
+    "statement": "theorem globally_passive : ∀ U ∈ Matrix.unitaryGroup Qatlib.Papers.ErgotropicGap16.MainResults.TwoQubit ℂ,\n  Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n      Qatlib.Papers.ErgotropicGap16.MainResults.state ≤\n    Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n      (Qatlib.Papers.ErgotropicGap16.MainResults.rotate U Qatlib.Papers.ErgotropicGap16.MainResults.state)",
+    "statement_sha256": "63116d753acf454b48719ab3da795927216732c5e3e83443400db27a99831383"
   },
   "Qatlib.Papers.ErgotropicGap16.MainResults.marginals_passive": {
     "file": "QatlibQuantumDynamics/Papers/ErgotropicGap16/MainResults/DegeneratePassivity.lean",
@@ -489,8 +489,8 @@
         "paper_id": "ErgotropicGap16"
       }
     ],
-    "statement": "theorem marginals_passive : ∀ U ∈ 𝐔[Fin 2],\n  Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.localH\n      Qatlib.Papers.ErgotropicGap16.MainResults.marginal ≤\n    Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.localH\n      (Qatlib.Papers.ErgotropicGap16.MainResults.rotate U Qatlib.Papers.ErgotropicGap16.MainResults.marginal)",
-    "statement_sha256": "6386804ca2dd20400aeb0dc9164a681c8ee2a35c72e69be9c00afdaeb9364e65"
+    "statement": "theorem marginals_passive : ∀ U ∈ Matrix.unitaryGroup (Fin 2) ℂ,\n  Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.localH\n      Qatlib.Papers.ErgotropicGap16.MainResults.marginal ≤\n    Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.localH\n      (Qatlib.Papers.ErgotropicGap16.MainResults.rotate U Qatlib.Papers.ErgotropicGap16.MainResults.marginal)",
+    "statement_sha256": "869ce9be42a8fe2f460bdce31852af366acd52382617be7fed6e0ca69622a0ed"
   },
   "Qatlib.Papers.ErgotropicGap16.MainResults.partial_transpose_form": {
     "file": "QatlibQuantumDynamics/Papers/ErgotropicGap16/MainResults/DegeneratePassivity.lean",
@@ -537,8 +537,8 @@
         "paper_id": "ErgotropicGap16"
       }
     ],
-    "statement": "theorem proposition_one_counterexample : (Qatlib.Papers.ErgotropicGap16.MainResults.state.PosSemidef ∧\n    Qatlib.Papers.ErgotropicGap16.MainResults.state.trace = 1) ∧\n  ¬Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable Qatlib.Papers.ErgotropicGap16.MainResults.state ∧\n    (∀ U ∈ 𝐔[Qatlib.Papers.ErgotropicGap16.MainResults.TwoQubit],\n        Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n            Qatlib.Papers.ErgotropicGap16.MainResults.state ≤\n          Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n            (Qatlib.Papers.ErgotropicGap16.MainResults.rotate U Qatlib.Papers.ErgotropicGap16.MainResults.state)) ∧\n      (Qatlib.Foundations.PureStateMath.PartialTrace Qatlib.Papers.ErgotropicGap16.MainResults.state =\n            Qatlib.Papers.ErgotropicGap16.MainResults.marginal ∧\n          Qatlib.Foundations.PureStateMath.PartialTrace\n              (Qatlib.Papers.ErgotropicGap16.MainResults.state.submatrix Prod.swap Prod.swap) =\n            Qatlib.Papers.ErgotropicGap16.MainResults.marginal) ∧\n        ∀ U ∈ 𝐔[Fin 2],\n          Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.localH\n              Qatlib.Papers.ErgotropicGap16.MainResults.marginal ≤\n            Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.localH\n              (Qatlib.Papers.ErgotropicGap16.MainResults.rotate U Qatlib.Papers.ErgotropicGap16.MainResults.marginal)",
-    "statement_sha256": "8ad1cc1a90bc259903f00b0362848482be935f20133126c2d371cbf6f2a82595"
+    "statement": "theorem proposition_one_counterexample : (Qatlib.Papers.ErgotropicGap16.MainResults.state.PosSemidef ∧\n    Qatlib.Papers.ErgotropicGap16.MainResults.state.trace = 1) ∧\n  ¬Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable Qatlib.Papers.ErgotropicGap16.MainResults.state ∧\n    (∀ U ∈ Matrix.unitaryGroup Qatlib.Papers.ErgotropicGap16.MainResults.TwoQubit ℂ,\n        Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n            Qatlib.Papers.ErgotropicGap16.MainResults.state ≤\n          Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n            (Qatlib.Papers.ErgotropicGap16.MainResults.rotate U Qatlib.Papers.ErgotropicGap16.MainResults.state)) ∧\n      (Qatlib.Foundations.PureStateMath.PartialTrace Qatlib.Papers.ErgotropicGap16.MainResults.state =\n            Qatlib.Papers.ErgotropicGap16.MainResults.marginal ∧\n          Qatlib.Foundations.PureStateMath.PartialTrace\n              (Qatlib.Papers.ErgotropicGap16.MainResults.state.submatrix Prod.swap Prod.swap) =\n            Qatlib.Papers.ErgotropicGap16.MainResults.marginal) ∧\n        ∀ U ∈ Matrix.unitaryGroup (Fin 2) ℂ,\n          Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.localH\n              Qatlib.Papers.ErgotropicGap16.MainResults.marginal ≤\n            Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.localH\n              (Qatlib.Papers.ErgotropicGap16.MainResults.rotate U Qatlib.Papers.ErgotropicGap16.MainResults.marginal)",
+    "statement_sha256": "6f6dea870d95add955bb43fbecd8cf3a01c40cad0586ba9864d3a792fa4dbffb"
   },
   "Qatlib.Papers.ErgotropicGap16.MainResults.state_density": {
     "file": "QatlibQuantumDynamics/Papers/ErgotropicGap16/MainResults/DegeneratePassivity.lean",
@@ -633,8 +633,8 @@
         "paper_id": "ErgotropicGap16"
       }
     ],
-    "statement": "theorem zero_ergotropy : IsGreatest\n    {w |\n      ∃ U ∈ 𝐔[Qatlib.Papers.ErgotropicGap16.MainResults.TwoQubit],\n        w =\n          Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n              Qatlib.Papers.ErgotropicGap16.MainResults.state -\n            Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n              (Qatlib.Papers.ErgotropicGap16.MainResults.rotate U Qatlib.Papers.ErgotropicGap16.MainResults.state)}\n    0 ∧\n  IsGreatest\n    {w |\n      ∃ U V,\n        U ∈ 𝐔[Fin 2] ∧\n          V ∈ 𝐔[Fin 2] ∧\n            w =\n              Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n                  Qatlib.Papers.ErgotropicGap16.MainResults.state -\n                Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n                  (Qatlib.Papers.ErgotropicGap16.MainResults.rotate (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) U V)\n                    Qatlib.Papers.ErgotropicGap16.MainResults.state)}\n    0",
-    "statement_sha256": "7a813c096e484a4fffeb63ad161349eb83e431e98ec1d6aa70e03f7402e69c61"
+    "statement": "theorem zero_ergotropy : IsGreatest\n    {w |\n      ∃ U ∈ Matrix.unitaryGroup Qatlib.Papers.ErgotropicGap16.MainResults.TwoQubit ℂ,\n        w =\n          Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n              Qatlib.Papers.ErgotropicGap16.MainResults.state -\n            Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n              (Qatlib.Papers.ErgotropicGap16.MainResults.rotate U Qatlib.Papers.ErgotropicGap16.MainResults.state)}\n    0 ∧\n  IsGreatest\n    {w |\n      ∃ U V,\n        U ∈ Matrix.unitaryGroup (Fin 2) ℂ ∧\n          V ∈ Matrix.unitaryGroup (Fin 2) ℂ ∧\n            w =\n              Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n                  Qatlib.Papers.ErgotropicGap16.MainResults.state -\n                Qatlib.Papers.ErgotropicGap16.MainResults.energy Qatlib.Papers.ErgotropicGap16.MainResults.totalH\n                  (Qatlib.Papers.ErgotropicGap16.MainResults.rotate (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) U V)\n                    Qatlib.Papers.ErgotropicGap16.MainResults.state)}\n    0",
+    "statement_sha256": "1d94860cd5f69f49afb64ccf5b683c698b58bee67e8ea9d8ad92c71ab20fcd37"
   },
   "Qatlib.Papers.IonInfoFt18.ExperimentBudget.active_time_per_point": {
     "file": "QatlibQuantumDynamics/Papers/IonInfoFt18/ExperimentBudget.lean",
