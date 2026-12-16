@@ -4,6 +4,8 @@
 
 Non-Markovian processes, control, feedback, quantum thermodynamics and speed limits. The [scope](workflow/scope.json) assigns 1,031 [candidate papers](workflow/candidates.csv) to this repository. None have been admitted or registered. The Lean root has no domain declarations. Batch 131 is the final audit.
 
+The 103 C09 candidates are already in batches 118–130. For C09 #7, batch 118, reconcile [MixedStartQsl18](https://github.com/quantum-atlas-ai/qatlib-metadata/blob/d8d189276c3e11fe328f5908eab90ef652e12d97/metadata/papers/MixedStartQsl18.json) with its 8 claims and 11 theorem bindings before admission. Preserve the original proof and source digest.
+
 | Group | Topic | Candidates | Batches |
 |---|---|---:|---:|
 | C12 | Non-Markovianity and information backflow | 103 | 1–13 |
