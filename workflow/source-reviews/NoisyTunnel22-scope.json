@@ -1,0 +1,68 @@
+{
+  "paper_id": "NoisyTunnel22",
+  "library_commit": "1f8de4daee171cd0c8befa490c21e3db303b4dd5",
+  "source_sha256": "d80c88fdbe2611011e6ead75ff06728710a8e9669d9525b0572ee8ee96ce8959",
+  "delivery": "individual results and findings",
+  "accepted_claim_scopes": [
+    "c002",
+    "c003",
+    "c007"
+  ],
+  "findings": [
+    "e001"
+  ],
+  "open_claims": [
+    "c001",
+    "c004",
+    "c005"
+  ],
+  "claims": {
+    "c001": {
+      "rank": "D",
+      "aspects": {
+        "math": "D"
+      },
+      "errata": []
+    },
+    "c002": {
+      "rank": "C",
+      "aspects": {
+        "math": "C"
+      },
+      "errata": []
+    },
+    "c003": {
+      "rank": "C",
+      "aspects": {
+        "math": "C"
+      },
+      "errata": [
+        "e001"
+      ]
+    },
+    "c004": {
+      "rank": "D",
+      "aspects": {
+        "math": "D"
+      },
+      "errata": []
+    },
+    "c005": {
+      "rank": "D",
+      "aspects": {
+        "math": "D"
+      },
+      "errata": []
+    },
+    "c007": {
+      "rank": "C",
+      "aspects": {
+        "math": "C"
+      },
+      "errata": [
+        "e001"
+      ]
+    }
+  },
+  "full_paper_coverage": false
+}

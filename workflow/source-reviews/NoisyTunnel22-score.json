@@ -1,0 +1,143 @@
+{
+  "paper_id": "NoisyTunnel22",
+  "source_sha256": "d80c88fdbe2611011e6ead75ff06728710a8e9669d9525b0572ee8ee96ce8959",
+  "library_commit": "1f8de4daee171cd0c8befa490c21e3db303b4dd5",
+  "dimensions": {
+    "asymptotic": {
+      "reason": "The damping with time and the Kubo-number regimes in §4.2 describe two-level physical dynamics. The paper gives no bound on scaling of a computational task.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "Sections 2 and 3 specify initial density states and continuous stochastic Hamiltonian dynamics. They give no gate word, register procedure, compilation or circuit-level implementation.",
+      "claims": {}
+    },
+    "math": {
+      "boundary": "For the opposite diagonal qubit states the trace distance is |b|. Under the corrected frequency relation, a signed curve satisfies the reduced two-component ODE and initial conditions. The positive-index peak sum is proved for Δ₁>ν>0. The full Gaussian/telegraph averaging and six-component generator, static-barrier coherence solutions, trajectory uniqueness and global state-pair optimization, identification of the sum with integrated rising arcs, and critical/overdamped cases are open.",
+      "target": "Verify the Gaussian and telegraph-noise Bloch generator of Eq. (4), the coherence laws, and the telegraph-only trace-distance and optimized positive-variation statements in Eqs. (8)–(12).",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumDynamics.Papers.NoisyTunnel22.MainResults.opposite_bias_trace_distance": {
+              "coverage": "restricted",
+              "note": "Eq. (8). Half trace norm for opposite physical biases. No optimization over initial pairs."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumDynamics.Papers.NoisyTunnel22.MainResults.oscillatory_reduced_solution": {
+              "coverage": "restricted",
+              "note": "Eq. (11). The reduced oscillatory system uses the corrected squared frequency. The full generator is outside scope."
+            },
+            "QatlibQuantumDynamics.Papers.NoisyTunnel22.MainResults.signed_bias_hasDerivAt": {
+              "coverage": "restricted",
+              "note": "Eq. (11). The reduced oscillatory system uses the corrected squared frequency. The full generator is outside scope."
+            },
+            "QatlibQuantumDynamics.Papers.NoisyTunnel22.MainResults.actual_trace_distance_at_pi": {
+              "coverage": "restricted",
+              "note": "Eq. (11). The reduced oscillatory system uses the corrected squared frequency. The full generator is outside scope."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c007": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumDynamics.Papers.NoisyTunnel22.MainResults.peak_magnitude": {
+              "coverage": "restricted",
+              "note": "Eq. (12). The convergent peak sum does not by itself justify the variational optimum."
+            },
+            "QatlibQuantumDynamics.Papers.NoisyTunnel22.MainResults.peak_stationary": {
+              "coverage": "restricted",
+              "note": "Eq. (12). The convergent peak sum does not by itself justify the variational optimum."
+            },
+            "QatlibQuantumDynamics.Papers.NoisyTunnel22.MainResults.oscillatory_peak_sum": {
+              "coverage": "restricted",
+              "note": "Eq. (12). The convergent peak sum does not by itself justify the variational optimum."
+            },
+            "QatlibQuantumDynamics.Papers.NoisyTunnel22.MainResults.kubo_peak_sum": {
+              "coverage": "restricted",
+              "note": "Eq. (12). The convergent peak sum does not by itself justify the variational optimum."
+            }
+          }
+        }
+      }
+    },
+    "resource": {
+      "reason": "Figures 1–3 are numerical contour calculations in physical units or scaled time. The paper gives no numeric budget in gates, samples, queries, memory or a comparable computational resource.",
+      "claims": {}
+    }
+  },
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "pp. 3–4 §2, Eqs. (1)–(4)": [
+        "c001"
+      ],
+      "pp. 5–6 §3, Eqs. (8)–(9)": [
+        "c002"
+      ],
+      "p. 9 §4.2, Eq. (11) and the frequency line": [
+        "c003"
+      ],
+      "pp. 4–5 §3, Eqs. (5)–(7)": [
+        "c004"
+      ],
+      "pp. 6–8 §4.1, Eq. (10), Fig. 1 and the semigroup paragraph": [
+        "c005"
+      ],
+      "pp. 9–10 §4.2, Eq. (12)": [
+        "c007"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "The zero-dephasing reduced pair cannot establish either the full noise averaging or the complete six-dimensional flow.",
+        "errata": []
+      },
+      "c002": {
+        "test": "At bias zero the states coincide. At either physical endpoint the formula gives unit trace distance.",
+        "errata": []
+      },
+      "c003": {
+        "test": "At Δ₁=2 and ν=1 the two initial curvatures differ, as recorded in e001.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c004": {
+        "test": "An initially diagonal preparation has zero off-diagonal contribution, but that case does not treat the superposition.",
+        "errata": []
+      },
+      "c005": {
+        "test": "The static-barrier limit sets the noise amplitude to zero, outside the strict oscillatory branch used here.",
+        "errata": []
+      },
+      "c007": {
+        "test": "Positive frequency and positive damping make the geometric ratio strictly below one. This calculation requires the corrected frequency.",
+        "errata": [
+          "e001"
+        ]
+      }
+    }
+  }
+}

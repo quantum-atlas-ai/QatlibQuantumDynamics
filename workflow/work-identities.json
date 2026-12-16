@@ -1,3 +1,26 @@
 {
-  "works": []
+  "works": [
+    {
+      "id": "arxiv:2208.07947",
+      "aliases": [],
+      "source_version": "2208.07947v1",
+      "source_sha256": "d80c88fdbe2611011e6ead75ff06728710a8e9669d9525b0572ee8ee96ce8959",
+      "implementations": [
+        {
+          "library": "Qatlib",
+          "repository": "quantum-atlas-ai/qatlib-metadata",
+          "ref": "v2026.12.10",
+          "paper_path": "metadata/papers/NoisyTunnel22.json",
+          "lean_commit": "45bde4085356ecb88785aa20a26862a49f091875",
+          "rating_source": "paper_record"
+        },
+        {
+          "library": "QatlibQuantumDynamics",
+          "paper_path": "metadata/papers/NoisyTunnel22.json",
+          "lean_commit": "1f8de4daee171cd0c8befa490c21e3db303b4dd5",
+          "rating_source": "paper_record"
+        }
+      ]
+    }
+  ]
 }

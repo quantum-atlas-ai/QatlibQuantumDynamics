@@ -1,3 +1,18 @@
 {
-  "papers": []
+  "papers": [
+    {
+      "paper_id": "NoisyTunnel22",
+      "arxiv_id": "2208.07947",
+      "source_version": "2208.07947v1",
+      "source_url": "https://arxiv.org/pdf/2208.07947v1",
+      "source_pdf_sha256": "d80c88fdbe2611011e6ead75ff06728710a8e9669d9525b0572ee8ee96ce8959",
+      "title": "Quantum Coherence and non-Markovianity in a Noisy Quantum Tunneling Problem",
+      "batch": 4,
+      "field": "C12",
+      "field_ordinal": 26,
+      "qatlas_id": "qa_01m0qvd1g9y9s8e9kh031vdrq7",
+      "locator": "pp. 5–6 §3, Eqs. (8)–(9) / p. 9 §4.2, Eq. (11) and the frequency line / pp. 9–10 §4.2, Eq. (12)",
+      "target": "For the opposite diagonal qubit states the trace distance is |b|. Under the corrected frequency relation, a signed curve satisfies the reduced two-component ODE and initial conditions. The positive-index peak sum is proved for Δ₁>ν>0. The full Gaussian/telegraph averaging and six-component generator, static-barrier coherence solutions, trajectory uniqueness and global state-pair optimization, identification of the sum with integrated rising arcs, and critical/overdamped cases are open."
+    }
+  ]
 }

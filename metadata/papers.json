@@ -1,0 +1,20 @@
+{
+  "NoisyTunnel22": {
+    "arxiv_id": "2208.07947",
+    "authors": [
+      "Nisreen Mohammed Mahdi",
+      "Arzu Kurt",
+      "Ferdi Altintas"
+    ],
+    "cited_by": [],
+    "claims": 6,
+    "file": "metadata/papers/NoisyTunnel22.json",
+    "modules": [
+      "QatlibQuantumDynamics.Papers.NoisyTunnel22.MainResults.TunnelDistance"
+    ],
+    "supplemental_results": 2,
+    "theorems": 14,
+    "title": "Quantum Coherence and non-Markovianity in a Noisy Quantum Tunneling Problem",
+    "year": "2022"
+  }
+}
