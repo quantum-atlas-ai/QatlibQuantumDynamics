@@ -1,42 +1,46 @@
-# Open-system dynamics and control
+<div align="center">
 
-[简体中文](README.zh.md) · [Planning and receipts](https://github.com/quantum-atlas-ai/QatlibQuantumDynamics/issues) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+# Qatlib · Quantum dynamics and control
 
-Non-Markovian processes, control, feedback, quantum thermodynamics and speed limits. The [scope](workflow/scope.json) assigns 1,031 [candidate papers](workflow/candidates.csv) to this repository. None have been admitted or registered. The Lean root has no domain declarations. Batch 131 is the final audit.
+[简体中文](README.zh.md) · [Papers](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?repo=QatlibQuantumDynamics) · [Findings](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?repo=QatlibQuantumDynamics&tab=errata) · [Dependencies & builds](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?tab=build) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
-We formalize original research papers. Reviews, surveys, tutorials, lecture notes and textbooks help locate primary sources. They remain available for citation and do not count as new formalization targets.
+</div>
 
-The 103 C09 candidates are already in batches 118–130. For C09 #7, batch 118, reconcile [MixedStartQsl18](https://github.com/quantum-atlas-ai/qatlib-metadata/blob/d8d189276c3e11fe328f5908eab90ef652e12d97/metadata/papers/MixedStartQsl18.json) with its 8 claims and 11 theorem bindings before admission. Preserve the original proof and source digest.
+The library focuses on how quantum states evolve under noise, measurement and control. Topics include non-Markovian processes, feedback, dynamical decoupling, quantum thermodynamics and speed limits.
 
-| Group | Topic | Candidates | Batches |
-|---|---|---:|---:|
-| C12 | Non-Markovianity and information backflow | 103 | 1–13 |
-| C18 | Continuous monitoring, trajectories and feedback | 103 | 14–26 |
-| C15 | Optimal control and pulse design | 103 | 27–39 |
-| C13 | Spin-boson environments and dephasing | 103 | 40–52 |
-| C14 | Dynamical decoupling and noise filters | 103 | 53–65 |
-| C16 | Shortcuts to adiabaticity | 103 | 66–78 |
-| C17 | Zeno dynamics and repeated measurements | 103 | 79–91 |
-| C19 | Work statistics and fluctuation relations | 104 | 92–104 |
-| C20 | Thermal machines and batteries | 103 | 105–117 |
-| C09 | Quantum speed limits | 103 | 118–130 |
+The [reading list](workflow/candidates.csv) is available for review. This library has not yet published paper-specific Lean results. The [source register](workflow/admitted.json) is empty.
 
-## Paper review
+## Using this library
 
-From the repository root, use Python 3.11 or later. Batches preserve the source order within each group and contain at most eight works. Only pinned editions with verified digests can be downloaded. The [admission list](workflow/admitted.json) is empty, so the download command makes no requests and writes no files.
+Install [elan](https://github.com/leanprover/elan) and run the commands from the repository root. The [toolchain](lean-toolchain) selects Lean 4.35.0. [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) is the only direct [Lake dependency](lakefile.toml). You can build this library without cloning other domain repositories.
 
-```sh
-python3 -B scripts/fetch_papers.py --check
-python3 -B scripts/fetch_papers.py --list --batch 1
-python3 -m venv .paper-tools
-. .paper-tools/bin/activate
-python -m pip install 'qatlas-cli==0.34.0'
-python -B scripts/fetch_papers.py --download .papers --batch 1
+The [root module](QatlibQuantumDynamics.lean) currently imports no Qatlib modules. The [import example](verification/Import.lean) shows how to load the package.
+
+```lean
+import QatlibQuantumDynamics
 ```
 
-## Independent build
+## Papers and findings
 
-Use Lean 4.35.0. The only direct dependency is [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10). The [baseline](workflow/baseline.json) records Metadata v2026.12.10 and the template revision. Other domain repositories are not required.
+We formalize results from original research papers. Reviews, surveys, tutorials, lecture notes and textbooks serve as background and help locate primary sources.
+
+### Source editions
+
+Use Python 3.11 or later to inspect the reading list. Until an edition and its digest have been verified, the download command retrieves no files.
+
+```sh
+python3 -m venv ../QatlibQuantumDynamics-paper-tools
+. ../QatlibQuantumDynamics-paper-tools/bin/activate
+python -m pip install 'qatlas-cli==0.34.0'
+python -B scripts/fetch_papers.py --list
+python -B scripts/fetch_papers.py --download ../QatlibQuantumDynamics-papers
+```
+
+## Verification
+
+The [version record](workflow/baseline.json) pairs [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) with [Metadata v2026.12.10](https://github.com/quantum-atlas-ai/qatlib-metadata/releases/tag/v2026.12.10). The [Lake manifest](lake-manifest.json) fixes transitive dependencies. The [verification workflow](.github/workflows/verify.yml) lists all checks.
+
+These checks validate the package and reference data. The optional Lean check in GitHub Actions verifies the root module and its import example.
 
 ```sh
 python3 -B scripts/check.py lint
@@ -44,4 +48,4 @@ python3 -B scripts/check_work_identities.py
 python3 -B scripts/export_metadata.py
 ```
 
-Automatic checks cover the roster, package lock and source binding. The empty root imports no Qatlib modules and needs no Qatlib artifacts. Run the optional Lean check in the [workflow](.github/workflows/verify.yml) to verify the root and its import. Before admitting papers, enable source retrieval for fixed editions, a full build, lint, consumer tests, axiom checks, compiled declaration export and paper review.
+[Qatlib](https://github.com/quantum-atlas-ai/qatlib) · [Metadata v4](metadata/manifest.json) · [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates)
