@@ -4,6 +4,8 @@
 
 本仓按 [分组清册](workflow/scope.json) 核对 1,031 篇[候选论文](workflow/candidates.csv)。当前准入 0 篇，登记 0 篇，Lean 根尚无领域声明。第 131 批用于总验收。
 
+C09 的 103 篇已包含在第 118–130 批。第 118 批中的 C09 第 7 篇已有[中央证明 MixedStartQsl18](https://github.com/quantum-atlas-ai/qatlib-metadata/blob/d8d189276c3e11fe328f5908eab90ef652e12d97/metadata/papers/MixedStartQsl18.json)。准入前逐一核查 8 条原文主张与 11 个声明绑定，保留原证明和原件摘要。
+
 | 组号 | 范围 | 候选数 | 批次 |
 |---|---|---:|---:|
 | C12 | 非马尔可夫动力学和信息回流 | 103 | 1–13 |

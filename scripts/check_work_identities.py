@@ -33,6 +33,13 @@ def candidates():
             require(item["status"] == "pending_review" and item["title"].strip(), "intake status")
             index += 1
     require(index == len(records) and batch + 1 == info["final_audit_batch"], "missing or extra entries")
+
+    # This work already has a central implementation. Reconcile it before admitting it.
+    qsl = [r for r in records if r["field"] == "C09" and r["ordinal"] == "7"]
+    require(len(qsl) == 1 and qsl[0]["batch"] == "118" and qsl[0]["arxiv"] == "1810.02260"
+            and qsl[0]["qatlas_id"] == "qa_01m0qv7bf22kentz4bypqrte09"
+            and qsl[0]["doi"].casefold() == "10.1103/physreva.98.042132", "MixedStartQsl18 identity")
+    require(not any((ROOT / "metadata/papers").glob("*.json")), "review existing proofs before registration")
     return records
 
 
