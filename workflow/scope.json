@@ -1,0 +1,84 @@
+{
+  "namespace": "QatlibQuantumDynamics",
+  "candidate_count": 1031,
+  "final_audit_batch": 131,
+  "groups": [
+    {
+      "id": "C12",
+      "name": "非马尔可夫动力学和信息回流",
+      "count": 103,
+      "first_batch": 1,
+      "last_batch": 13
+    },
+    {
+      "id": "C18",
+      "name": "连续监测、随机轨迹与反馈",
+      "count": 103,
+      "first_batch": 14,
+      "last_batch": 26
+    },
+    {
+      "id": "C15",
+      "name": "量子最优控制与脉冲设计",
+      "count": 103,
+      "first_batch": 27,
+      "last_batch": 39
+    },
+    {
+      "id": "C13",
+      "name": "自旋玻色环境与纯退相干",
+      "count": 103,
+      "first_batch": 40,
+      "last_batch": 52
+    },
+    {
+      "id": "C14",
+      "name": "动态解耦与噪声滤波",
+      "count": 103,
+      "first_batch": 53,
+      "last_batch": 65
+    },
+    {
+      "id": "C16",
+      "name": "绝热捷径与反绝热驱动",
+      "count": 103,
+      "first_batch": 66,
+      "last_batch": 78
+    },
+    {
+      "id": "C17",
+      "name": "量子 Zeno 与重复测量",
+      "count": 103,
+      "first_batch": 79,
+      "last_batch": 91
+    },
+    {
+      "id": "C19",
+      "name": "量子功统计与涨落关系",
+      "count": 104,
+      "first_batch": 92,
+      "last_batch": 104
+    },
+    {
+      "id": "C20",
+      "name": "量子热机、制冷与电池",
+      "count": 103,
+      "first_batch": 105,
+      "last_batch": 117
+    },
+    {
+      "id": "C09",
+      "name": "量子速度极限",
+      "count": 103,
+      "first_batch": 118,
+      "last_batch": 130
+    }
+  ],
+  "sha256": "808b95f356ebdd1f57d95b7a569aebd25dd60a8d5c13489429d3b76d72cb80f4",
+  "origin": {
+    "retrieved": "2026-12-01",
+    "source": "tracking-10000.csv",
+    "sha256": "ddbfc233346fe82935da6775695aec07377a7887bad9dc24d2e5b99a69eb8baf"
+  },
+  "assignment_date": "2026-12-16"
+}
