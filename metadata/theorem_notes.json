@@ -1,0 +1,22 @@
+{
+  "Qatlib.Papers.SuperfluidHel18.CenterlineCL.instNonemptyVorticityElement": {
+    "note": "There exists a VorticityElement.",
+    "statement_sha256": "e80d53d6b370b938d3d736662f5559c273fafd70566ec5ce73f5119e0c0322e7"
+  },
+  "Qatlib.Papers.SuperfluidHel18.SeifertCWF.RegularSeifertPhaseJumpData.component_flux": {
+    "note": "For each component i, the boundary flux equals the phase jump divided by 2π times the sum of κ j times link i j over j ≠ i and the phase jump divided by 2π times the sum of writhe i and twist i.",
+    "statement_sha256": "3b8c8de808d46a2ad419dec13c9bba2b1309167f435105ad8a97232ddf683fd6"
+  },
+  "Qatlib.Papers.SuperfluidHel18.SeifertCWF.RegularSeifertPhaseJumpData.nonzero_phase_jump": {
+    "note": "For every component, the phase jump is nonzero.",
+    "statement_sha256": "89ec835157f19b8623e34caaecdb3619e42eb35975aea2409c505f1875d63cce"
+  },
+  "Qatlib.Papers.SuperfluidHel18.SeifertCWF.RegularSeifertPhaseJumpData.punctured_boundary_flux_zero": {
+    "note": "The boundary fluxes sum to zero over all components.",
+    "statement_sha256": "04ba49855dc9b80340fb94996c594d2be1bf33b6de7913fca4ea86174a87c227"
+  },
+  "Qatlib.Papers.SuperfluidHel18.SeifertCWF.RegularSeifertPhaseJumpData.regular_phase_jump": {
+    "note": "For every component i, the phase jump equals 2π times κ i.",
+    "statement_sha256": "e9433a859145c542450bca8df3f7131f6f9c1006178be020079275b7f82d59db"
+  }
+}

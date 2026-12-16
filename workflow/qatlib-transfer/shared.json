@@ -1,0 +1,82 @@
+{
+  "Qatlib.Concepts.EffectiveGauge.HopfAtlas.hopf_imI": {
+    "module": "Qatlib.Concepts.ManyBody.Fields.EffectiveGauge.HopfAtlas.Model",
+    "file": "Qatlib/Concepts/ManyBody/Fields/EffectiveGauge/HopfAtlas/Model.lean",
+    "statement": "theorem hopf_imI : ∀ (q : Quaternion ℝ),\n  (Qatlib.Concepts.EffectiveGauge.HopfAtlas.hopf q).imI = q.re ^ 2 + q.imI ^ 2 - q.imJ ^ 2 - q.imK ^ 2",
+    "statement_sha256": "54f58a15ff320e6a0285d9ef48efd94c732cddfff537c5ef1c199a00c72ed25c",
+    "note": "The `i` component of the Hopf image is the sum of the squared real and `i` coordinates minus\nthe sum of the squared `j` and `k` coordinates.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.EffectiveGauge.HopfAtlas.hopf_imJ": {
+    "module": "Qatlib.Concepts.ManyBody.Fields.EffectiveGauge.HopfAtlas.Model",
+    "file": "Qatlib/Concepts/ManyBody/Fields/EffectiveGauge/HopfAtlas/Model.lean",
+    "statement": "theorem hopf_imJ : ∀ (q : Quaternion ℝ), (Qatlib.Concepts.EffectiveGauge.HopfAtlas.hopf q).imJ = 2 * (q.imI * q.imJ - q.re * q.imK)",
+    "statement_sha256": "2bfed1042ab339979c6c8fbb160a7df6e13efa6f7f0f1888f54bac6a89686a6c",
+    "note": "The `j` component of the Hopf image is twice the difference `q.imI * q.imJ - q.re * q.imK`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.EffectiveGauge.HopfAtlas.hopf_imK": {
+    "module": "Qatlib.Concepts.ManyBody.Fields.EffectiveGauge.HopfAtlas.Model",
+    "file": "Qatlib/Concepts/ManyBody/Fields/EffectiveGauge/HopfAtlas/Model.lean",
+    "statement": "theorem hopf_imK : ∀ (q : Quaternion ℝ), (Qatlib.Concepts.EffectiveGauge.HopfAtlas.hopf q).imK = 2 * (q.re * q.imJ + q.imI * q.imK)",
+    "statement_sha256": "0aa35e8e36250d9fffb32bf7e8091e22b42ee6aeb19948ca8db6ac0792ee7b12",
+    "note": "The `k` component of the Hopf image is twice the sum `q.re * q.imJ + q.imI * q.imK`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.EffectiveGauge.HopfAtlas.hopf_phase": {
+    "module": "Qatlib.Concepts.ManyBody.Fields.EffectiveGauge.HopfAtlas.Model",
+    "file": "Qatlib/Concepts/ManyBody/Fields/EffectiveGauge/HopfAtlas/Model.lean",
+    "statement": "theorem hopf_phase : ∀ (t : ℝ) (q : Quaternion ℝ),\n  Qatlib.Concepts.EffectiveGauge.HopfAtlas.hopf (Qatlib.Concepts.EffectiveGauge.HopfAtlas.phase t * q) =\n    Qatlib.Concepts.EffectiveGauge.HopfAtlas.hopf q",
+    "statement_sha256": "d03f11604a148108db1467c106ae015f000cde21923a6f72cb695563bdd03803",
+    "note": "The Hopf map is invariant under left multiplication by any quaternion phase.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.EffectiveGauge.HopfAtlas.hopf_re": {
+    "module": "Qatlib.Concepts.ManyBody.Fields.EffectiveGauge.HopfAtlas.Model",
+    "file": "Qatlib/Concepts/ManyBody/Fields/EffectiveGauge/HopfAtlas/Model.lean",
+    "statement": "theorem hopf_re : ∀ (q : Quaternion ℝ), (Qatlib.Concepts.EffectiveGauge.HopfAtlas.hopf q).re = 0",
+    "statement_sha256": "7f190bc5d04ceb7e162fdd56be09139f531bd19dc14c2f2bea496977fdff775c",
+    "note": "The Hopf map produces a quaternion with zero real part for every quaternion input.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.EffectiveGauge.HopfAtlas.phase_norm": {
+    "module": "Qatlib.Concepts.ManyBody.Fields.EffectiveGauge.HopfAtlas.Model",
+    "file": "Qatlib/Concepts/ManyBody/Fields/EffectiveGauge/HopfAtlas/Model.lean",
+    "statement": "theorem phase_norm : ∀ (t : ℝ), ‖Qatlib.Concepts.EffectiveGauge.HopfAtlas.phase t‖ = 1",
+    "statement_sha256": "3a3985d1628c6c11ca7dfb68f6c61e4c5e4e7c8913f778f7b0d2da073d8ad464",
+    "note": "The quaternion phase has norm one at every real angle.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.EffectiveGauge.TorusFourier.normalizedConnectionPoisson_spec": {
+    "module": "Qatlib.Concepts.ManyBody.Fields.EffectiveGauge.TorusFourier.ConnectionPoisson",
+    "file": "Qatlib/Concepts/ManyBody/Fields/EffectiveGauge/TorusFourier/ConnectionPoisson.lean",
+    "statement": "theorem normalizedConnectionPoisson_spec : ∀ (q : Qatlib.Concepts.EffectiveGauge.HopfAtlas.QuaternionField) (hq : ContDiff ℝ (↑⊤) q)\n  (hp : Qatlib.Concepts.EffectiveGauge.HopfAtlas.IsPeriodicField q),\n  ContDiff ℝ (↑⊤) (Qatlib.Concepts.EffectiveGauge.TorusFourier.normalizedConnectionPoisson q hq hp) ∧\n    Qatlib.Concepts.EffectiveGauge.TorusFourier.IsUnitPeriodicField\n        (Qatlib.Concepts.EffectiveGauge.TorusFourier.normalizedConnectionPoisson q hq hp) ∧\n      ∀ (x : Qatlib.Concepts.EffectiveGauge.HopfAtlas.SpatialPoint),\n        ∑ j,\n            Qatlib.Concepts.EffectiveGauge.HopfAtlas.spatialWordPartial\n              (Qatlib.Concepts.EffectiveGauge.TorusFourier.normalizedConnectionPoisson q hq hp) [j, j] x =\n          -∑ j,\n              Qatlib.Concepts.EffectiveGauge.HopfAtlas.spatialWordPartial\n                (Qatlib.Concepts.EffectiveGauge.HopfAtlas.normalizedConnectionReal q j) [j] x",
+    "statement_sha256": "dd47aa69384ad56fc1657dcb6fb8fdbef8f6c0b83cfa696b7a1d117b1979c9dd",
+    "note": "The normalized connection potential of a smooth physically periodic quaternion field is smooth and unit-periodic. At every point its Laplacian equals the negative divergence of the normalized connection.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.MemoryKernel.TransferTensorSim.convolution_transferTensor": {
+    "module": "Qatlib.Concepts.Dynamics.OpenSystems.MemoryKernel.TransferTensorSim",
+    "file": "Qatlib/Concepts/Dynamics/OpenSystems/MemoryKernel/TransferTensorSim.lean",
+    "statement": "theorem convolution_transferTensor : ∀ {A : Type u_1} [inst : Ring A] (maps : ℕ → A),\n  maps 0 = 1 →\n    ∀ (n : ℕ),\n      Qatlib.Concepts.MemoryKernel.TransferTensorSim.convolution\n          (Qatlib.Concepts.MemoryKernel.TransferTensorSim.transferTensor maps) maps n =\n        maps (n + 1)",
+    "statement_sha256": "63adef2688255039a019ee3589bc166b5da1b82f0976e4bbcaa3e31f90ecd489",
+    "note": "One convolution step reproduces the dynamical map when its initial value is the identity.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.MemoryKernel.TransferTensorSim.norm_trajectory_sub_truncated_le": {
+    "module": "Qatlib.Concepts.Dynamics.OpenSystems.MemoryKernel.TransferTensorSim",
+    "file": "Qatlib/Concepts/Dynamics/OpenSystems/MemoryKernel/TransferTensorSim.lean",
+    "statement": "theorem norm_trajectory_sub_truncated_le : ∀ {A : Type u_1} [inst : NormedRing A] {kernel exact approx : ℕ → A} {initial : A} {order : ℕ} {B q δ : ℝ},\n  Qatlib.Concepts.MemoryKernel.TransferTensorSim.IsTrajectory kernel initial exact →\n    Qatlib.Concepts.MemoryKernel.TransferTensorSim.IsTrajectory\n        (Qatlib.Concepts.MemoryKernel.TransferTensorSim.truncate kernel order) initial approx →\n      0 ≤ B →\n        0 ≤ q →\n          0 ≤ δ →\n            (∀ (t : ℕ), ‖exact t‖ ≤ B) →\n              (∀ (t : ℕ), Qatlib.Concepts.MemoryKernel.TransferTensorSim.retainedMass kernel order t ≤ q) →\n                (∀ (t : ℕ), Qatlib.Concepts.MemoryKernel.TransferTensorSim.tailMass kernel order t ≤ δ) →\n                  ∀ (n : ℕ),\n                    ‖exact n - approx n‖ ≤ δ * B * Qatlib.Concepts.MemoryKernel.TransferTensorSim.amplification q n",
+    "statement_sha256": "ca83e3a612134a39c2838fb0eee23bd3fd9e5b79745f4d9e55ec38fc462aad0a",
+    "note": "Uniform bounds on retained mass and the tail yield a geometric cumulative norm estimate.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.MemoryKernel.TransferTensorSim.propagate_isTrajectory": {
+    "module": "Qatlib.Concepts.Dynamics.OpenSystems.MemoryKernel.TransferTensorSim",
+    "file": "Qatlib/Concepts/Dynamics/OpenSystems/MemoryKernel/TransferTensorSim.lean",
+    "statement": "theorem propagate_isTrajectory : ∀ {A : Type u_1} [inst : Semiring A] (kernel : ℕ → A) (initial : A),\n  Qatlib.Concepts.MemoryKernel.TransferTensorSim.IsTrajectory kernel initial\n    (Qatlib.Concepts.MemoryKernel.TransferTensorSim.propagate kernel initial)",
+    "statement_sha256": "116ee2ec42f20403fee94d0721e75386f92f772cefc9dcf2821c2c9b4d1cdedd",
+    "note": "The recursive propagator satisfies the initial condition and the convolution equation.",
+    "note_source": "docstring"
+  }
+}
